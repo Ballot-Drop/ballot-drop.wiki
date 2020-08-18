@@ -1,6 +1,6 @@
 |State|Owner|Notes|
 |----|----|----|
-|Alabama| | |
+|Alabama| Katherine | |
 |Alaska| | |
 |Arizona| Joanna H| |
 |Arkansas| | |
