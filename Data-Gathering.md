@@ -23,28 +23,34 @@ Our goal is two-fold. One, we want to capture as much context as possible so tha
 1. Join our Slack (we will also send an invitation), and take part in the conversation! Feel free to ask questions, share insights, and engage with us. This is 100% volunteer-driven and we are here to help make this as easy as possible.
 
 1. We are using an online platform to gather data: Airtable Election Database. We will send you an e-mail with login instructions. 
-        * Note: Airtable is directly powering the website. With that in mind, if we change column headers, or add new columns it will create challenges for the website itself. Please do not change the columns. If you have feedback on something that might be missing, or that we should change, let us know in Slack and we will take care of it!
+    * _Note: Airtable is directly powering the website. With that in mind, if we change column headers or tab names, or add new columns it will create challenges for the website itself. Please do not change the columns. If you have feedback on something that might be missing, or that we should change, let us know in Slack and we will take care of it!_
 
-1. Using Airtable: 
-On the first tab, titled “State Absentee Voting Data”, please review the information we have collected for your adopted state and verify that it is correct. We recommend checking against the websites we provided under item 1 above. 
+1. **Using Airtable:**
+On the first tab, titled “State Absentee Voting Data”, please review the information we have collected for your adopted state and verify that it is correct. We recommend checking against the websites we provided under item 1 above.
+![image](https://user-images.githubusercontent.com/37924/90529590-1d555480-e131-11ea-9e45-b06f0efb3b95.png)
+
     1. If you hover your cursor over a cell, the full text included in the cell should pop up. To edit, simply double click the cell.
     1. Please pay special attention to the “Ballot Drop Off Options” and “Can Someone Else Return Your Ballot?” Columns. 
-            * Note: Many of the decisions about where ballots can be dropped off, who can drop them off, and whether or not a signature or notary is required fall under state law. That is why we are collecting this information on the state tab. 
+            * Note: Many of the decisions about where ballots can be dropped off, who can drop them off, and whether or not a signature or 
+notary is required fall under **state law**. That is why we are collecting this information on the state tab.
+![image](https://user-images.githubusercontent.com/37924/90529649-2f36f780-e131-11ea-8ab9-4183e7e0bb51.png)
 
-    1. Within the “Ballot Drop Off Options” column, please include a short sentence that explains whether a ballot must be dropped off at a county election office, if it can be dropped off at an early voting site, or if the jurisdiction provides drop off boxes. Note that specific addresses are not needed here.
-    1. This step may require some extended research to find the answer. For example, for the state of Georgia, you will need to dig into their Absentee Voting Guide for the answer:
+    1. Within the “Ballot Drop Off Options” column, please include a short sentence that explains whether a ballot must be dropped off at a county election office, if it can be dropped off at an early voting site, or if the jurisdiction provides drop off boxes. **Note that specific addresses are not needed here.**
+        * This step may require some extended research to find the answer. For example, for the state of Georgia, you will need to dig into their Absentee Voting Guide for the answer:
+![image](https://user-images.githubusercontent.com/37924/90529829-60172c80-e131-11ea-963b-04f5efefaa95.png)
 
     1. In the “Can Someone Else Return Your Ballot?” Column, please indicate (as information allows) whether the voter must return their ballot, if a family or close acquaintance can drop off the ballot, or if someone else can return the ballot (i.e. a community volunteer). Some states have a rule that states a maximum number of ballots that any single individual can return. If the information is available, please include in this cell.   
         * A good resource for this information is here: https://www.ncsl.org/research/elections-and-campaigns/vopp-table-10-who-can-collect-and-return-an-absentee-ballot-other-than-the-voter.aspx
 
 1. Ok – onto Tab 2 (“County Local Election Information”):
+![image](https://user-images.githubusercontent.com/37924/90529950-88069000-e131-11ea-80b9-1d8e1752907a.png)
 
 1. Scroll to your adopted state, and begin to fill in the information for each column. In many cases, this information will be available on the state Secretary of State’s website. In some cases, you will need to go to the local chief election official’s website. 
     * We are aiming to collect location information for all local election offices because this is most commonly where ballots can be dropped off – especially in rural communities.
 
 1. Fill out the information (chief election office/officer, address, phone number, website, hours of operation, etc.) as completely as you can. 
 
-1. We have included a “Comment” column in the second table. In that column, please feel free to include any additional explanation, context, or website links that you come across during your research. If you find an inventory of ballot drop off locations, or drop box locations, please include the link to the website here.
+1. We have included a “Comment” column in the second table. In that column, please feel free to include any additional explanation, context, or website links that you come across during your research. **If you find an inventory of ballot drop off locations, or drop box locations, please include the link to the website here.**
     * For example, you might find a link like this from Arizona: https://www.co.apache.az.us/recorder/voter-registration/places-to-early-vote-drop-off-ballots/
 
 1. Once you complete the second tab within our database, you can take a long, deep breath and let us know that you are finished. We will follow up with additional instructions.
