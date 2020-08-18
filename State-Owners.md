@@ -2,14 +2,14 @@
 |----|----|----|
 |Alabama| | |
 |Alaska| | |
-|Arizona| | |
+|Arizona| Joanna H| |
 |Arkansas| | |
 |California| | |
-|Colorado| | |
+|Colorado| PJ | |
 |Connecticut| | |
-|Delaware| | |
-|Florida| | |
-|Georgia| | |
+|Delaware| G&T | |
+|Florida|Farley | |
+|Georgia| Joanna H| |
 |Hawaii| | |
 |Idaho| | |
 |Illinois| | |
@@ -18,7 +18,7 @@
 |Kansas| | |
 |Kentucky| | |
 |Louisiana| | | 
-|Maine| | |
+|Maine| Evan, Katie & Emily | |
 |Maryland| | |
 |Massachusetts| | |
 |Michigan| | |
@@ -31,13 +31,13 @@
 |New Hampshire| | |
 |New Jersey| | |
 |New Mexico| | |
-|New York| | |
-|North Carolina| | |
+|New York| Evan, Katie & Emily| |
+|North Carolina| Chris & Betsy | |
 |North Dakota| | |
-|Ohio| | |
+|Ohio| Evan, Katie & Emily| |
 |Oklahoma| | | 
 |Oregon| | |
-|Pennsylvania| | |
+|Pennsylvania| Evan, Katie & Emily| |
 |Rhode Island| | |
 |South Carolina| | |
 |South Dakota| | |
