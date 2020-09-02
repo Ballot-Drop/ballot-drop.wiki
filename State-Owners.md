@@ -21,7 +21,7 @@
 |Maine| Evan, Katie & Emily | |
 |Maryland| | |
 |Massachusetts| | |
-|Michigan| | |
+|Michigan| Scott R | |
 |Minnesota| | |
 |Mississippi| | |
 |Missouri| | |
